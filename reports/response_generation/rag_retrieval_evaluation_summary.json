@@ -1,0 +1,10 @@
+{
+    "section_aware_scenarios": 2,
+    "section_aware_passed": 2,
+    "five_category_scenarios": 5,
+    "five_category_passed": 5,
+    "overall_passed": 7,
+    "overall_scenarios": 7,
+    "overall_status": "PASS",
+    "account_access_evidence_note": "Retrieved evidence is Q&A rather than official policy and requires human verification."
+}

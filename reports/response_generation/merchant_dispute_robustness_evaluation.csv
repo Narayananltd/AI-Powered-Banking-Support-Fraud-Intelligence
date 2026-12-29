@@ -1,0 +1,6 @@
+test_id,query,recommended_sections,expected_sections,retrieved_sections,missing_sections,result_count,fallback_used,fallback_sections,duplicate_check,passed
+1,My UPI payment failed but money was deducted. When will I get it back?,['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],[],1,False,[],True,True
+2,I paid a merchant but the transaction failed. How can I dispute it?,['3. MERCHANT DISPUTE PROCESS'],['3. MERCHANT DISPUTE PROCESS'],['3. MERCHANT DISPUTE PROCESS'],[],1,False,[],True,True
+3,How long does a failed card transaction reversal take?,['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],[],1,False,[],True,True
+4,I want to dispute a transaction made with my debit card.,['3. MERCHANT DISPUTE PROCESS'],['3. MERCHANT DISPUTE PROCESS'],['3. MERCHANT DISPUTE PROCESS'],[],1,False,[],True,True
+5,"My ATM did not dispense cash, but my account was debited.",['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],[],1,True,['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],True,True

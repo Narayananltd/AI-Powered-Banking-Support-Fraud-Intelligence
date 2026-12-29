@@ -1,0 +1,6 @@
+Model,Accuracy,Macro F1,Account Access Recall,Fraud Recall
+Weighted Logistic Regression - 1.5,0.675,0.6714285714285714,0.4,0.8
+Logistic Regression - Word TF-IDF,0.675,0.6434523809523809,0.2,0.9
+Linear SVM - Word TF-IDF,0.675,0.6434523809523809,0.2,0.9
+Linear SVM - Word + Character TF-IDF,0.65,0.6371483375959079,0.3,0.8
+Weighted Logistic Regression - 1.75,0.6,0.6061957963963618,0.4,0.6

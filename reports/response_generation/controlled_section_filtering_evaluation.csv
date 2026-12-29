@@ -1,0 +1,4 @@
+category,retrieved_chunks,all_results_allowed,status
+Loan,1,True,PASS
+Merchant Dispute,2,True,PASS
+KYC,2,True,PASS

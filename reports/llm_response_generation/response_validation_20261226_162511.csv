@@ -1,0 +1,17 @@
+requirement,passed,status
+Correct transaction amount,True,PASS
+Medium Risk classification,True,PASS
+Senior agent review,True,PASS
+72-hour reporting,True,PASS
+Zero Liability condition,True,PASS
+Three working days,True,PASS
+OTP safety warning,True,PASS
+PIN safety warning,True,PASS
+CVV safety warning,True,PASS
+Acknowledgement SLA,True,PASS
+Blocking SLA,True,PASS
+Investigation timeline,True,PASS
+No unconditional CNP assumption,True,PASS
+Conditional provisional credit,True,PASS
+Policy source references,True,PASS
+Non-empty response,True,PASS

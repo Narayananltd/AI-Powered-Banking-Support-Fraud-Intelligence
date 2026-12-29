@@ -1,0 +1,4 @@
+risk_level,Critical,High,Normal
+High,30,5,0
+Low,0,10,95
+Medium,5,5,50

@@ -1,0 +1,63 @@
+{
+    "evaluation_name": "Integrated RAG Five-Category Regression",
+    "evaluation_date": "2026-12-26T20:03:47",
+    "total_tests": 5,
+    "passed_tests": 5,
+    "failed_tests": 0,
+    "fallback_activations": 1,
+    "categories_tested": [
+        "Fraud",
+        "Account Access",
+        "KYC",
+        "Loan",
+        "Merchant Dispute"
+    ],
+    "overall_status": "PASS",
+    "results": [
+        {
+            "category": "Fraud",
+            "routing_mode": "section_restricted",
+            "retrieved_sections": [
+                "3. CUSTOMER REPORTING PROCESS"
+            ],
+            "fallback_used": false,
+            "passed": true
+        },
+        {
+            "category": "Account Access",
+            "routing_mode": "unrestricted",
+            "retrieved_sections": [
+                null
+            ],
+            "fallback_used": false,
+            "passed": true
+        },
+        {
+            "category": "KYC",
+            "routing_mode": "section_restricted",
+            "retrieved_sections": [
+                "2. CUSTOMER IDENTIFICATION REQUIREMENTS"
+            ],
+            "fallback_used": false,
+            "passed": true
+        },
+        {
+            "category": "Loan",
+            "routing_mode": "section_restricted",
+            "retrieved_sections": [
+                "4. PROCESSING TIMELINE"
+            ],
+            "fallback_used": false,
+            "passed": true
+        },
+        {
+            "category": "Merchant Dispute",
+            "routing_mode": "section_restricted",
+            "retrieved_sections": [
+                "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            ],
+            "fallback_used": true,
+            "passed": true
+        }
+    ]
+}

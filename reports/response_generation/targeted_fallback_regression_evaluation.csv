@@ -1,0 +1,6 @@
+category,result_count,fallback_used,retrieved_sections,missing_sections,passed
+Fraud,1,False,['3. CUSTOMER REPORTING PROCESS'],[],True
+Account Access,1,False,[None],[],True
+KYC,1,False,['2. CUSTOMER IDENTIFICATION REQUIREMENTS'],[],True
+Loan,1,False,['4. PROCESSING TIMELINE'],[],True
+Merchant Dispute,2,True,"['3. MERCHANT DISPUTE PROCESS', '2. AUTO-REVERSAL TIMELINES (RBI Mandate)']",[],True

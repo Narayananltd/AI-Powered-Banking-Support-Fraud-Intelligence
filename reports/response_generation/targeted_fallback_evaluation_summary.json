@@ -1,0 +1,23 @@
+{
+    "evaluation_name": "Targeted Section-Level RAG Fallback",
+    "evaluation_date": "2026-12-26T19:50:29",
+    "primary_threshold": 0.3,
+    "fallback_threshold": 0.25,
+    "fallback_scope": "Missing recommended sections only",
+    "merchant_dispute": {
+        "status": "PASS",
+        "fallback_used": true,
+        "retrieved_sections": [
+            "3. MERCHANT DISPUTE PROCESS",
+            "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+        ],
+        "missing_sections": []
+    },
+    "regression": {
+        "total_categories": 5,
+        "passed_categories": 5,
+        "failed_categories": 0,
+        "overall_status": "PASS"
+    },
+    "account_access_note": "Retrieved evidence is Q&A content, not approved policy. Human verification remains required."
+}

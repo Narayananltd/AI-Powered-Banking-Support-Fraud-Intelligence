@@ -1,0 +1,6 @@
+category,retrieved_chunks,source_type,threshold_check,source_check,default_section_filter_check,status
+Fraud/Unauthorized,4,policy,True,True,True,PASS
+Account Access,2,qa,True,True,True,PASS
+KYC,4,policy,True,True,True,PASS
+Loan,4,policy,True,True,True,PASS
+Merchant Dispute,4,policy,True,True,True,PASS

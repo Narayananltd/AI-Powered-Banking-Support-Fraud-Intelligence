@@ -1,0 +1,6 @@
+scenario,expected_policy,expected_policy_rank,success_top_5
+Unauthorized Transaction,fraud_handling_policy.txt,1,True
+KYC Verification,kyc_policy.txt,1,True
+Loan Eligibility,loan_processing_policy.txt,1,True
+Failed Transaction and Refund,refund_dispute_policy.txt,1,True
+Suspicious OTP,fraud_handling_policy.txt,1,True

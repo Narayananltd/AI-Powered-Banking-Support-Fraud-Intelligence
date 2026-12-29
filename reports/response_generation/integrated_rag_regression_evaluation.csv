@@ -1,0 +1,6 @@
+test_id,category,query,recommended_sections,retrieved_sections,missing_sections,result_count,routing_mode,fallback_used,fallback_sections,duplicate_check,passed
+1,Fraud,I noticed an unauthorized transaction in my bank account.,['3. CUSTOMER REPORTING PROCESS'],['3. CUSTOMER REPORTING PROCESS'],[],1,section_restricted,False,[],True,True
+2,Account Access,I cannot log in to my net banking account.,,[None],[],1,unrestricted,False,[],True,True
+3,KYC,What documents are required for KYC verification?,['2. CUSTOMER IDENTIFICATION REQUIREMENTS'],['2. CUSTOMER IDENTIFICATION REQUIREMENTS'],[],1,section_restricted,False,[],True,True
+4,Loan,How long does loan application processing take?,['4. PROCESSING TIMELINE'],['4. PROCESSING TIMELINE'],[],1,section_restricted,False,[],True,True
+5,Merchant Dispute,"My ATM did not dispense cash, but my account was debited.",['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],[],1,section_restricted,True,['2. AUTO-REVERSAL TIMELINES (RBI Mandate)'],True,True

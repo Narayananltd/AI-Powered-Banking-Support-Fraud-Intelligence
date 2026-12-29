@@ -1,0 +1,32 @@
+**CUSTOMER RESPONSE**  
+I’m sorry to hear about the unauthorized ₹35,000 transaction. Please follow the steps below so we can investigate and resolve the issue as quickly as possible.
+
+**RECOMMENDED NEXT STEPS**  
+1. **Report the transaction immediately** – Use the “Report Fraud” option in the mobile banking app or visit your nearest branch.  
+2. **Provide transaction details** – Include the date, amount (₹35,000), and merchant name.  
+3. **Ask for a provisional credit** – A provisional credit is only granted if the investigation confirms the transaction as CNP fraud; otherwise, it will not be applied.  
+4. **Keep the reference number** – You will receive a unique complaint reference number; keep it for all future correspondence.  
+5. **Check for updates** – We will update you every 7 days on the investigation progress.
+
+
+**ZERO LIABILITY CONDITION**
+
+Under the supplied project policy, Zero Liability applies when the customer
+reports the unauthorized transaction within 3 working days. This is a
+separate condition from the 72-hour reporting instruction. Eligibility
+must be assessed according to the applicable policy conditions.
+
+**RISK / ESCALATION NOTE**  
+- The ₹35,000 transaction is classified as **Medium Risk** (₹10,000–₹50,000) per the risk classification policy.  
+- A senior agent will review the case.  
+- The transaction is not automatically treated as CNP fraud; confirmation is required before any provisional credit is issued.  
+- If reported within 72 hours, the case will be acknowledged within 1 working hour and the card/account can be blocked within 30 minutes of your request.  
+- The investigation is expected to be completed within 30–45 working days.  
+- Customers must never share OTP, PIN, CVV, or passwords over phone or email.
+
+**POLICY SOURCES**  
+- fraud_handling_policy.txt – Section 3. CUSTOMER REPORTING PROCESS, Chunk ID 4  
+- fraud_handling_policy.txt – Section 5. RISK CLASSIFICATION, Chunk ID 6  
+- fraud_handling_policy.txt – Section 4. BANK RESPONSE SLA, Chunk ID 5  
+- refund_dispute_policy.txt – Section 3. MERCHANT DISPUTE PROCESS, Chunk ID 4  
+- fraud_handling_policy.txt – Section 8. CUSTOMER COMMUNICATION STANDARDS, Chunk ID 9

@@ -1,0 +1,6 @@
+scenario,requested_category,include_qa,results_returned,retrieval_success,evidence_types,retrieved_sources,retrieved_sections
+Fraud,Fraud/Unauthorized,False,4,True,policy,fraud_handling_policy.txt,3. CUSTOMER REPORTING PROCESS | 6. MANDATORY ACTIONS FOR HIGH-RISK CASES | 9. REGULATORY COMPLIANCE | 5. RISK CLASSIFICATION
+Account Access,Account Access,True,3,True,qa,04_qa_pairs.json,Q&A entry | Q&A entry | Q&A entry
+KYC,KYC,False,4,True,policy,kyc_policy.txt,7. CUSTOMER RIGHTS | 3. KYC CATEGORIES | 6. CONSEQUENCES OF NON-COMPLIANCE | 2. CUSTOMER IDENTIFICATION REQUIREMENTS
+Loan,Loan,False,4,True,policy,loan_processing_policy.txt,4. PROCESSING TIMELINE | Introduction | 3. DOCUMENT CHECKLIST | 7. FORECLOSURE & PART-PREPAYMENT
+Merchant Dispute,Merchant Dispute,False,4,True,policy,refund_dispute_policy.txt,3. MERCHANT DISPUTE PROCESS | Introduction | 1. SCOPE | 6. CUSTOMER COMPENSATION

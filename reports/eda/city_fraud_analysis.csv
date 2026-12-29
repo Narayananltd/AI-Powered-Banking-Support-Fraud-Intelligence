@@ -1,0 +1,15 @@
+﻿city,total_transactions,fraud_transactions,fraud_rate
+Dubai,38,38,100.0
+Unknown,38,38,100.0
+New York,49,49,100.0
+Singapore,29,29,100.0
+London,47,47,100.0
+Kuala Lumpur,43,43,100.0
+Hyderabad,198,0,0.0
+Delhi,249,0,0.0
+Chennai,211,0,0.0
+Bangalore,219,0,0.0
+Ahmedabad,248,0,0.0
+Kolkata,215,0,0.0
+Mumbai,206,0,0.0
+Pune,210,0,0.0

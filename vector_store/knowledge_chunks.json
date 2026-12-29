@@ -1,0 +1,592 @@
+[
+    {
+        "content": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 1,
+            "section_title": "Introduction"
+        }
+    },
+    {
+        "content": "1. SCOPE\nThis policy applies to all unauthorized transactions, card fraud, UPI fraud, net banking fraud, and identity theft cases reported by retail banking customers.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 2,
+            "section_title": "1. SCOPE"
+        }
+    },
+    {
+        "content": "2. DEFINITIONS\n2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.\n2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.\n2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.\n2.4 Account Takeover: Unauthorized access to customer banking credentials.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 3,
+            "section_title": "2. DEFINITIONS"
+        }
+    },
+    {
+        "content": "3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 4,
+            "section_title": "3. CUSTOMER REPORTING PROCESS"
+        }
+    },
+    {
+        "content": "4. BANK RESPONSE SLA\n4.1 Acknowledgement: Within 1 working hour of complaint.\n4.2 Card/Account Block: Immediately on customer request, within 30 minutes.\n4.3 Provisional Credit: Within 10 working days for CNP fraud.\n4.4 Investigation completion: 30-45 working days.\n4.5 Final Resolution: Refund or rejection notice within 45 working days.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 5,
+            "section_title": "4. BANK RESPONSE SLA"
+        }
+    },
+    {
+        "content": "5. RISK CLASSIFICATION\nHIGH RISK — Immediate escalation required:\n  - Transaction amount > ₹50,000\n  - Multiple fraudulent transactions\n  - Suspected SIM swap or phishing\n  - Cross-border fraudulent transactions\n  - Account takeover attempt\n\nMEDIUM RISK — Senior agent review:\n  - Transaction amount ₹10,000–₹50,000\n  - Single unauthorized recurring charge\n  - Merchant dispute\n\nLOW RISK — Standard agent handling:\n  - Transaction amount < ₹10,000\n  - Suspected duplicate charge\n  - Subscription dispute",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 6,
+            "section_title": "5. RISK CLASSIFICATION"
+        }
+    },
+    {
+        "content": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES\n6.1 Block all payment instruments immediately.\n6.2 Reset net banking and mobile banking credentials.\n6.3 Notify fraud risk team within 1 hour.\n6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.\n6.5 Preserve all logs and transaction records for 7 years.\n6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 7,
+            "section_title": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES"
+        }
+    },
+    {
+        "content": "7. CHARGEBACK PROCESS\n7.1 First Presentment: Bank sends dispute to merchant's acquirer.\n7.2 Merchant Response: Merchant has 30 days to respond.\n7.3 Pre-Arbitration: If merchant rejects, bank files pre-arbitration.\n7.4 Arbitration: Final resolution by card network (Visa/Mastercard/RuPay).",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 8,
+            "section_title": "7. CHARGEBACK PROCESS"
+        }
+    },
+    {
+        "content": "8. CUSTOMER COMMUNICATION STANDARDS\n8.1 Acknowledge within 1 working hour.\n8.2 Provide unique complaint reference number.\n8.3 Update customer every 7 days on investigation progress.\n8.4 Never ask customer to share OTP, PIN, or CVV over phone or email.\n8.5 Use empathetic language; customer is a victim.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 9,
+            "section_title": "8. CUSTOMER COMMUNICATION STANDARDS"
+        }
+    },
+    {
+        "content": "9. REGULATORY COMPLIANCE\n9.1 RBI Master Direction on Limiting Liability of Customers (2017) applies.\n9.2 All fraud cases > ₹1 crore to be reported to RBI within 24 hours.\n9.3 Quarterly fraud MIS to be submitted to Board Risk Committee.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "fraud_handling_policy.txt",
+            "category": "fraud_handling",
+            "chunk_id": 10,
+            "section_title": "9. REGULATORY COMPLIANCE"
+        }
+    },
+    {
+        "content": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\nVersion 5.1 | Effective: 01-Apr-2024\nIssuing Authority: Chief Compliance Officer",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "kyc_policy.txt",
+            "category": "kyc",
+            "chunk_id": 1,
+            "section_title": "Introduction"
+        }
+    },
+    {
+        "content": "1. REGULATORY FRAMEWORK\nThis policy is governed by:\n  - Prevention of Money Laundering Act (PMLA) 2002\n  - RBI Master Direction on KYC (2016, updated 2023)\n  - FATF Recommendations\n  - Foreign Exchange Management Act (FEMA) 1999",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "kyc_policy.txt",
+            "category": "kyc",
+            "chunk_id": 2,
+            "section_title": "1. REGULATORY FRAMEWORK"
+        }
+    },
+    {
+        "content": "2. CUSTOMER IDENTIFICATION REQUIREMENTS\n2.1 Officially Valid Documents (OVDs) for Individuals:\n  - Aadhaar (mandatory for resident Indians)\n  - Passport\n  - Driving Licence\n  - Voter's Identity Card\n  - NREGA Job Card\n  - PAN Card (for financial transactions > ₹50,000)\n\n2.2 Documents for Non-Individuals (Companies/Firms):\n  - Certificate of Incorporation\n  - Memorandum and Articles of Association\n  - Board Resolution\n  - PAN of entity and all directors/partners\n  - Proof of registered office address",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "kyc_policy.txt",
+            "category": "kyc",
+            "chunk_id": 3,
+            "section_title": "2. CUSTOMER IDENTIFICATION REQUIREMENTS"
+        }
+    },
+    {
+        "content": "3. KYC CATEGORIES\n3.1 Simplified KYC: Applicable for low-risk accounts with annual credit < ₹1L.\n3.2 Full KYC: Mandatory for all other accounts. Requires OVD + photograph.\n3.3 Enhanced Due Diligence (EDD): Mandatory for PEP, NRI, high-value, high-risk customers.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "kyc_policy.txt",
+            "category": "kyc",
+            "chunk_id": 4,
+            "section_title": "3. KYC CATEGORIES"
+        }
+    },
+    {
+        "content": "4. PERIODIC KYC REVIEW\n4.1 High Risk customers: Every 2 years\n4.2 Medium Risk customers: Every 8 years\n4.3 Low Risk customers: Every 10 years\n4.4 NRI accounts: Annual review mandatory\n4.5 Dormant accounts: Full KYC on reactivation",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "kyc_policy.txt",
+            "category": "kyc",
+            "chunk_id": 5,
+            "section_title": "4. PERIODIC KYC REVIEW"
+        }
+    },
+    {
+        "content": "5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)\n5.1 Customer must be physically present for live video interaction.\n5.2 Liveliness check mandatory — static image not accepted.\n5.3 Facial match with OVD photograph to be conducted.\n5.4 Agent must verify document details live on screen.\n5.5 Session to be recorded and stored for 5 years.\n5.6 Geolocation of customer to be captured during V-CIP.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "kyc_policy.txt",
+            "category": "kyc",
+            "chunk_id": 6,
+            "section_title": "5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)"
+        }
+    },
+    {
+        "content": "6. CONSEQUENCES OF NON-COMPLIANCE\n6.1 Account to be restricted: No credits/debits above ₹10,000.\n6.2 Freeze after 6 months of pending KYC.\n6.3 Account closure after 12 months if KYC not completed.\n6.4 Regulatory reporting to Financial Intelligence Unit (FIU-IND).",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "kyc_policy.txt",
+            "category": "kyc",
+            "chunk_id": 7,
+            "section_title": "6. CONSEQUENCES OF NON-COMPLIANCE"
+        }
+    },
+    {
+        "content": "7. CUSTOMER RIGHTS\n7.1 Right to be informed of KYC requirements at account opening.\n7.2 Right to update KYC information at any branch.\n7.3 Right to appeal account freeze decision within 30 days.\n7.4 Right to receive a copy of submitted documents.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "kyc_policy.txt",
+            "category": "kyc",
+            "chunk_id": 8,
+            "section_title": "7. CUSTOMER RIGHTS"
+        }
+    },
+    {
+        "content": "8. STAFF OBLIGATIONS\n8.1 Never photocopy OVDs without customer consent.\n8.2 Mask Aadhaar number (last 4 digits only) in records.\n8.3 Report suspicious customers to Compliance immediately.\n8.4 Maintain customer confidentiality as per IT Act 2000.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "kyc_policy.txt",
+            "category": "kyc",
+            "chunk_id": 9,
+            "section_title": "8. STAFF OBLIGATIONS"
+        }
+    },
+    {
+        "content": "RETAIL LOAN PROCESSING POLICY\nVersion 4.0 | Effective: 01-Jan-2024\nIssuing Authority: Head of Retail Credit",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "loan_processing_policy.txt",
+            "category": "loan_processing",
+            "chunk_id": 1,
+            "section_title": "Introduction"
+        }
+    },
+    {
+        "content": "1. LOAN PRODUCT CATEGORIES\n1.1 Home Loan: Up to ₹5 crore, tenure up to 30 years, LTV max 80%\n1.2 Personal Loan: Up to ₹30L, tenure up to 5 years, unsecured\n1.3 Car Loan: Up to ₹50L, tenure up to 7 years, vehicle as collateral\n1.4 Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study\n1.5 Business Loan: Up to ₹2 crore, secured/unsecured, tenure up to 7 years",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "loan_processing_policy.txt",
+            "category": "loan_processing",
+            "chunk_id": 2,
+            "section_title": "1. LOAN PRODUCT CATEGORIES"
+        }
+    },
+    {
+        "content": "2. ELIGIBILITY CRITERIA\n2.1 Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)\n2.2 Minimum CIBIL Score:\n  - Home Loan: 700\n  - Personal Loan: 720\n  - Car Loan: 680\n  - Business Loan: 700\n2.3 Minimum Income:\n  - Salaried: ₹25,000/month net take-home\n  - Self-employed: ₹3L annual net profit (ITR-based)\n2.4 Employment stability: Minimum 2 years with current employer (salaried)",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "loan_processing_policy.txt",
+            "category": "loan_processing",
+            "chunk_id": 3,
+            "section_title": "2. ELIGIBILITY CRITERIA"
+        }
+    },
+    {
+        "content": "3. DOCUMENT CHECKLIST\n3.1 Common documents (all loans):\n  - KYC documents (Aadhaar + PAN)\n  - Last 6-month bank statement\n  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)\n  - Loan application form\n\n3.2 Additional (Home Loan):\n  - Property documents, Title deed, Sale agreement\n  - NOC from builder/society\n  - Approved building plan\n\n3.3 Additional (Business Loan):\n  - GST returns (last 2 years)\n  - Audited balance sheet\n  - Business continuity proof (min 3 years)",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "loan_processing_policy.txt",
+            "category": "loan_processing",
+            "chunk_id": 4,
+            "section_title": "3. DOCUMENT CHECKLIST"
+        }
+    },
+    {
+        "content": "4. PROCESSING TIMELINE\n4.1 Personal Loan (pre-approved): Same day disbursement\n4.2 Personal Loan (standard): 3-5 working days\n4.3 Home Loan: 15-21 working days (subject to legal/technical verification)\n4.4 Car Loan: 2-3 working days after delivery challan\n4.5 Business Loan: 7-10 working days",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "loan_processing_policy.txt",
+            "category": "loan_processing",
+            "chunk_id": 5,
+            "section_title": "4. PROCESSING TIMELINE"
+        }
+    },
+    {
+        "content": "5. INTEREST RATES (Indicative, subject to RBI policy)\n5.1 Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)\n5.2 Personal Loan: 10.5% – 18% p.a. (based on credit profile)\n5.3 Car Loan: 8.75% – 11% p.a.\n5.4 Education Loan: 8.5% – 12% p.a.\n5.5 Business Loan: 11% – 16% p.a.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "loan_processing_policy.txt",
+            "category": "loan_processing",
+            "chunk_id": 6,
+            "section_title": "5. INTEREST RATES (Indicative, subject to RBI policy)"
+        }
+    },
+    {
+        "content": "6. REJECTION REASONS & CUSTOMER COMMUNICATION\n6.1 Low credit score: Advise customer to clear dues, avoid new credit, wait 6 months.\n6.2 Insufficient income: Advise add co-applicant or opt for lower loan amount.\n6.3 Document deficiency: Provide specific document list; customer can reapply within 30 days.\n6.4 Negative credit history: Advise seek credit counselling; wait 12 months.\n6.5 All rejection letters must be issued within 3 working days of decision.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "loan_processing_policy.txt",
+            "category": "loan_processing",
+            "chunk_id": 7,
+            "section_title": "6. REJECTION REASONS & CUSTOMER COMMUNICATION"
+        }
+    },
+    {
+        "content": "7. FORECLOSURE & PART-PREPAYMENT\n7.1 Floating rate loans: No foreclosure charges (as per RBI directive).\n7.2 Fixed rate personal loans: 2% of outstanding principal.\n7.3 Part-prepayment: Minimum ₹10,000; maximum 3 times per year.\n7.4 No-dues certificate: Issued within 7 working days of final payment.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "loan_processing_policy.txt",
+            "category": "loan_processing",
+            "chunk_id": 8,
+            "section_title": "7. FORECLOSURE & PART-PREPAYMENT"
+        }
+    },
+    {
+        "content": "8. GRIEVANCE REDRESSAL\n8.1 Level 1: Branch manager — resolution within 5 working days.\n8.2 Level 2: Nodal Officer — resolution within 15 working days.\n8.3 Level 3: Banking Ombudsman — if unresolved within 30 days.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "loan_processing_policy.txt",
+            "category": "loan_processing",
+            "chunk_id": 9,
+            "section_title": "8. GRIEVANCE REDRESSAL"
+        }
+    },
+    {
+        "content": "REFUND & DISPUTE RESOLUTION POLICY\nVersion 2.3 | Effective: 15-Mar-2024\nIssuing Authority: Head of Customer Experience",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "refund_dispute_policy.txt",
+            "category": "refund_dispute",
+            "chunk_id": 1,
+            "section_title": "Introduction"
+        }
+    },
+    {
+        "content": "1. SCOPE\nThis policy covers disputes related to:\n  - Failed transactions (amount debited, not credited to beneficiary)\n  - Duplicate charges\n  - Merchant disputes (goods/services not received)\n  - ATM cash-not-dispensed complaints\n  - UPI failure reversals",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "refund_dispute_policy.txt",
+            "category": "refund_dispute",
+            "chunk_id": 2,
+            "section_title": "1. SCOPE"
+        }
+    },
+    {
+        "content": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)\n2.1 UPI failed transactions: Auto-reversal within T+1 business day\n2.2 IMPS failed transactions: Auto-reversal within T+1 business day\n2.3 NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day\n2.4 Card declined transactions: Immediate (no amount deducted)\n2.5 ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed)",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "refund_dispute_policy.txt",
+            "category": "refund_dispute",
+            "chunk_id": 3,
+            "section_title": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+        }
+    },
+    {
+        "content": "3. MERCHANT DISPUTE PROCESS\n3.1 Customer raises dispute within 30 days of transaction.\n3.2 Bank raises chargeback with card network within 5 days.\n3.3 Provisional credit within 10 working days (amounts > ₹1,000).\n3.4 If merchant provides valid proof: Chargeback rejected, provisional credit reversed.\n3.5 Final resolution within 45 working days.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "refund_dispute_policy.txt",
+            "category": "refund_dispute",
+            "chunk_id": 4,
+            "section_title": "3. MERCHANT DISPUTE PROCESS"
+        }
+    },
+    {
+        "content": "4. REFUND MODES\n4.1 Original payment mode preferred (card refund to card, UPI to source account).\n4.2 NEFT if original mode unavailable.\n4.3 Cheque in exceptional cases (account closed, etc.).\n4.4 No cash refunds above ₹2,000.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "refund_dispute_policy.txt",
+            "category": "refund_dispute",
+            "chunk_id": 5,
+            "section_title": "4. REFUND MODES"
+        }
+    },
+    {
+        "content": "5. ESCALATION MATRIX\n5.1 Frontline Agent: Handle standard disputes (< ₹10,000, < 30 days old).\n5.2 Senior Agent: Disputes ₹10,000–₹1,00,000 or > 30 days.\n5.3 Nodal Officer: > ₹1,00,000 or unresolved after 15 days.\n5.4 Grievance Redressal Officer: Legal notices, media complaints, ombudsman cases.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "refund_dispute_policy.txt",
+            "category": "refund_dispute",
+            "chunk_id": 6,
+            "section_title": "5. ESCALATION MATRIX"
+        }
+    },
+    {
+        "content": "6. CUSTOMER COMPENSATION\n6.1 If ATM delay > 5 days: ₹100 per day credited automatically.\n6.2 If bank error causes loss: Full amount + 2% per annum interest from transaction date.\n6.3 NEFT/RTGS wrong credit (bank error): Full refund within 2 working days.\n6.4 NACH mandate wrong debit: Refund + ₹500 compensation per incident.",
+        "metadata": {
+            "source_type": "policy",
+            "source_file": "refund_dispute_policy.txt",
+            "category": "refund_dispute",
+            "chunk_id": 7,
+            "section_title": "6. CUSTOMER COMPENSATION"
+        }
+    },
+    {
+        "content": "Category: Fraud\nQuestion: I noticed an unauthorized transaction of ₹15,000 on my account. What should I do?\nAnswer: Please report immediately via our 24x7 helpline or mobile app. We will block your card, raise a dispute, and if reported within 3 working days, you have zero liability under RBI guidelines. A provisional credit will be issued within 10 working days.\nPolicy Reference: Fraud Handling Policy §3, §4\nRisk Level: High\nSuggested Action: Block card, raise dispute, escalate to fraud team",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA001",
+            "category": "Fraud",
+            "policy_ref": "Fraud Handling Policy §3, §4",
+            "risk_level": "High",
+            "suggested_action": "Block card, raise dispute, escalate to fraud team"
+        }
+    },
+    {
+        "content": "Category: Fraud\nQuestion: How long does fraud investigation take?\nAnswer: Fraud investigations are completed within 30-45 working days. You will receive updates every 7 days. A provisional credit may be applied within 10 working days for eligible cases.\nPolicy Reference: Fraud Handling Policy §4\nRisk Level: Medium\nSuggested Action: Update customer with reference number",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA002",
+            "category": "Fraud",
+            "policy_ref": "Fraud Handling Policy §4",
+            "risk_level": "Medium",
+            "suggested_action": "Update customer with reference number"
+        }
+    },
+    {
+        "content": "Category: Fraud\nQuestion: Someone used my OTP to transfer money. Can I get a refund?\nAnswer: If the OTP was shared voluntarily, liability may apply per RBI guidelines. If it was obtained through phishing/vishing, report immediately. Our fraud team will investigate. Account access will be suspended immediately for safety.\nPolicy Reference: Fraud Handling Policy §3.2, §6\nRisk Level: High\nSuggested Action: Suspend account access, escalate to fraud team, advise FIR",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA003",
+            "category": "Fraud",
+            "policy_ref": "Fraud Handling Policy §3.2, §6",
+            "risk_level": "High",
+            "suggested_action": "Suspend account access, escalate to fraud team, advise FIR"
+        }
+    },
+    {
+        "content": "Category: Fraud\nQuestion: Multiple small transactions are showing up that I didn't make\nAnswer: Multiple micro-transactions could indicate card skimming or credential compromise. Your card will be blocked immediately. A new card will be dispatched and a police complaint (FIR) will be filed on your behalf. Please do not use existing card.\nPolicy Reference: Fraud Handling Policy §5 High Risk\nRisk Level: High\nSuggested Action: Block card, dispatch new card, file FIR",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA004",
+            "category": "Fraud",
+            "policy_ref": "Fraud Handling Policy §5 High Risk",
+            "risk_level": "High",
+            "suggested_action": "Block card, dispatch new card, file FIR"
+        }
+    },
+    {
+        "content": "Category: Fraud\nQuestion: I received an OTP I didn't request. Is my account safe?\nAnswer: An unrequested OTP could indicate a fraud attempt or SIM swap. Your account has been placed under temporary hold. Please change your mobile banking PIN immediately and visit the nearest branch with ID proof.\nPolicy Reference: Fraud Handling Policy §5, §6.2\nRisk Level: High\nSuggested Action: Suspend account, advise branch visit, reset credentials",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA005",
+            "category": "Fraud",
+            "policy_ref": "Fraud Handling Policy §5, §6.2",
+            "risk_level": "High",
+            "suggested_action": "Suspend account, advise branch visit, reset credentials"
+        }
+    },
+    {
+        "content": "Category: Loan\nQuestion: What is the minimum CIBIL score required for a personal loan?\nAnswer: The minimum CIBIL score for a personal loan is 720. A higher score may qualify you for better interest rates ranging from 10.5% to 18% p.a. If your score is below 720, we recommend clearing existing dues and reapplying after 6 months.\nPolicy Reference: Loan Processing Policy §2.2\nRisk Level: Low\nSuggested Action: Share eligibility criteria, suggest credit improvement steps",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA006",
+            "category": "Loan",
+            "policy_ref": "Loan Processing Policy §2.2",
+            "risk_level": "Low",
+            "suggested_action": "Share eligibility criteria, suggest credit improvement steps"
+        }
+    },
+    {
+        "content": "Category: Loan\nQuestion: How long will my home loan take to get approved?\nAnswer: Home loan processing takes 15-21 working days after complete document submission. This includes legal verification of property documents, technical appraisal, and credit assessment. Pre-approved customers may receive faster processing.\nPolicy Reference: Loan Processing Policy §4.3\nRisk Level: Low\nSuggested Action: Share document checklist, set timeline expectation",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA007",
+            "category": "Loan",
+            "policy_ref": "Loan Processing Policy §4.3",
+            "risk_level": "Low",
+            "suggested_action": "Share document checklist, set timeline expectation"
+        }
+    },
+    {
+        "content": "Category: Loan\nQuestion: Can I foreclose my floating rate home loan without charges?\nAnswer: Yes. As per RBI guidelines, there are no foreclosure charges on floating rate home loans. You only need to pay the outstanding principal plus accrued interest up to the foreclosure date. A no-dues certificate will be issued within 7 working days.\nPolicy Reference: Loan Processing Policy §7.1\nRisk Level: Low\nSuggested Action: Calculate outstanding amount, process foreclosure request",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA008",
+            "category": "Loan",
+            "policy_ref": "Loan Processing Policy §7.1",
+            "risk_level": "Low",
+            "suggested_action": "Calculate outstanding amount, process foreclosure request"
+        }
+    },
+    {
+        "content": "Category: Loan\nQuestion: My loan application was rejected. What can I do?\nAnswer: A rejection letter with specific reasons will be issued within 3 working days. Common reasons include low credit score, insufficient income, or document deficiency. Based on the reason, we can guide you on adding a co-applicant, improving your credit profile, or reapplying for a lower amount.\nPolicy Reference: Loan Processing Policy §6\nRisk Level: Low\nSuggested Action: Share rejection reasons, provide improvement guidance",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA009",
+            "category": "Loan",
+            "policy_ref": "Loan Processing Policy §6",
+            "risk_level": "Low",
+            "suggested_action": "Share rejection reasons, provide improvement guidance"
+        }
+    },
+    {
+        "content": "Category: Loan\nQuestion: I lost my job. Can I pause my loan EMIs?\nAnswer: Yes, we have EMI moratorium options. We can evaluate a restructuring request under RBI guidelines. Please visit your nearest branch with employment separation letter. An EMI holiday of up to 3 months may be granted with interest capitalized during the period.\nPolicy Reference: Loan Processing Policy — Restructuring clause\nRisk Level: High\nSuggested Action: Initiate restructuring request, connect to relationship manager",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA010",
+            "category": "Loan",
+            "policy_ref": "Loan Processing Policy — Restructuring clause",
+            "risk_level": "High",
+            "suggested_action": "Initiate restructuring request, connect to relationship manager"
+        }
+    },
+    {
+        "content": "Category: KYC\nQuestion: Why is my account restricted? I submitted KYC documents last week.\nAnswer: Documents may be pending verification (typically 48 hours). If submitted online, please also confirm via the branch. If restrictions persist beyond 48 hours, please call our helpline with your complaint reference number for priority processing.\nPolicy Reference: KYC Policy §6.1\nRisk Level: Medium\nSuggested Action: Check document status, escalate if pending > 48 hours",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA011",
+            "category": "KYC",
+            "policy_ref": "KYC Policy §6.1",
+            "risk_level": "Medium",
+            "suggested_action": "Check document status, escalate if pending > 48 hours"
+        }
+    },
+    {
+        "content": "Category: KYC\nQuestion: My Aadhaar name and bank name don't match. How do I fix this?\nAnswer: A name mismatch requires physical branch visit. Please bring a gazette notification or court affidavit for name correction. Alternatively, submit a written request with supporting documents. The update will be processed within 5 working days.\nPolicy Reference: KYC Policy §2.1\nRisk Level: Medium\nSuggested Action: Guide to branch, request gazette notification or affidavit",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA012",
+            "category": "KYC",
+            "policy_ref": "KYC Policy §2.1",
+            "risk_level": "Medium",
+            "suggested_action": "Guide to branch, request gazette notification or affidavit"
+        }
+    },
+    {
+        "content": "Category: KYC\nQuestion: What documents do I need for KYC?\nAnswer: For individuals: Aadhaar card (mandatory), PAN card (for transactions above ₹50,000), and a recent photograph. For enhanced accounts, additional address proof may be required. NRI customers need a valid passport and overseas address proof.\nPolicy Reference: KYC Policy §2.1\nRisk Level: Low\nSuggested Action: Share document checklist based on account type",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA013",
+            "category": "KYC",
+            "policy_ref": "KYC Policy §2.1",
+            "risk_level": "Low",
+            "suggested_action": "Share document checklist based on account type"
+        }
+    },
+    {
+        "content": "Category: KYC\nQuestion: How often do I need to update my KYC?\nAnswer: KYC refresh frequency depends on your risk category: High-risk customers every 2 years, Medium-risk every 8 years, Low-risk every 10 years. NRI accounts require annual review. You will receive an advance notification before your KYC expires.\nPolicy Reference: KYC Policy §4\nRisk Level: Low\nSuggested Action: Share KYC review schedule, send reminder",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA014",
+            "category": "KYC",
+            "policy_ref": "KYC Policy §4",
+            "risk_level": "Low",
+            "suggested_action": "Share KYC review schedule, send reminder"
+        }
+    },
+    {
+        "content": "Category: Account Access\nQuestion: I'm locked out of my net banking. How do I regain access?\nAnswer: Net banking access is temporarily suspended after 3 failed login attempts. You can reset access by: (1) Generating new IPIN at ATM, (2) Calling our IVR helpline, or (3) Visiting nearest branch with ID proof. Access is restored immediately upon successful PIN reset.\nPolicy Reference: Account Access Policy\nRisk Level: Low\nSuggested Action: Guide through IPIN reset steps",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA015",
+            "category": "Account Access",
+            "policy_ref": "Account Access Policy",
+            "risk_level": "Low",
+            "suggested_action": "Guide through IPIN reset steps"
+        }
+    },
+    {
+        "content": "Category: Account Access\nQuestion: My salary hasn't been credited even though it's the 5th\nAnswer: Salary delays may be due to employer's payroll batch timing or bank holidays. Please check with your HR/payroll team first. If the employer has processed payment but amount not credited by EOD, raise a complaint and we will trace the NEFT/RTGS transaction.\nPolicy Reference: Standard account operations\nRisk Level: Low\nSuggested Action: Advise HR check first, trace NEFT if needed",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA016",
+            "category": "Account Access",
+            "policy_ref": "Standard account operations",
+            "risk_level": "Low",
+            "suggested_action": "Advise HR check first, trace NEFT if needed"
+        }
+    },
+    {
+        "content": "Category: Fraud\nQuestion: I got a call from someone claiming to be from the bank asking for my CVV\nAnswer: This is a vishing (voice phishing) attempt. Our bank NEVER asks for CVV, OTP, or PIN over phone or email. Do not share any information. Report this number to our fraud helpline immediately. Your account will be monitored for unusual activity.\nPolicy Reference: Fraud Handling Policy §8.4\nRisk Level: High\nSuggested Action: Alert fraud monitoring, log caller number, advise customer",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA017",
+            "category": "Fraud",
+            "policy_ref": "Fraud Handling Policy §8.4",
+            "risk_level": "High",
+            "suggested_action": "Alert fraud monitoring, log caller number, advise customer"
+        }
+    },
+    {
+        "content": "Category: Account Access\nQuestion: Can I open a joint account with my spouse?\nAnswer: Yes. Both account holders must visit the branch with PAN, Aadhaar, and passport-size photographs. You can choose the operational mode: Either or Survivor (most common), Former or Survivor, or Jointly. The process takes 1-2 working days.\nPolicy Reference: Account Opening Policy\nRisk Level: Low\nSuggested Action: Guide to branch with checklist",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA018",
+            "category": "Account Access",
+            "policy_ref": "Account Opening Policy",
+            "risk_level": "Low",
+            "suggested_action": "Guide to branch with checklist"
+        }
+    },
+    {
+        "content": "Category: Loan\nQuestion: What is the maximum education loan I can get for studying abroad?\nAnswer: Education loans for overseas studies are available up to ₹40 lakh. A moratorium applies during the study period plus 6 months after course completion. Interest rates range from 8.5% to 12% p.a. Eligible courses include those at recognized universities abroad with admission proof.\nPolicy Reference: Loan Processing Policy §1.4\nRisk Level: Low\nSuggested Action: Share application checklist, connect to education loan specialist",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA019",
+            "category": "Loan",
+            "policy_ref": "Loan Processing Policy §1.4",
+            "risk_level": "Low",
+            "suggested_action": "Share application checklist, connect to education loan specialist"
+        }
+    },
+    {
+        "content": "Category: KYC\nQuestion: My video KYC keeps failing. What should I do?\nAnswer: V-CIP failures are often due to poor lighting, internet connectivity, or document quality. Try: (1) Use a well-lit area, (2) Ensure stable 4G/WiFi connection, (3) Keep Aadhaar clearly visible. If issues persist, a fresh V-CIP link will be sent, or visit branch for physical KYC.\nPolicy Reference: KYC Policy §5\nRisk Level: Low\nSuggested Action: Re-send V-CIP link, suggest branch as fallback",
+        "metadata": {
+            "source_type": "qa",
+            "source_file": "04_qa_pairs.json",
+            "record_id": "QA020",
+            "category": "KYC",
+            "policy_ref": "KYC Policy §5",
+            "risk_level": "Low",
+            "suggested_action": "Re-send V-CIP link, suggest branch as fallback"
+        }
+    }
+]

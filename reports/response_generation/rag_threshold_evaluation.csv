@@ -1,0 +1,6 @@
+scenario,requested_category,include_qa,min_similarity,results_returned,retrieval_success,evidence_types,average_similarity,retrieved_sources
+Fraud,Fraud/Unauthorized,False,0.3,4,True,policy,0.4224,fraud_handling_policy.txt
+Account Access,Account Access,True,0.3,1,True,qa,0.8359,04_qa_pairs.json
+KYC,KYC,False,0.3,4,True,policy,0.4964,kyc_policy.txt
+Loan,Loan,False,0.3,4,True,policy,0.4941,loan_processing_policy.txt
+Merchant Dispute,Merchant Dispute,False,0.3,4,True,policy,0.4952,refund_dispute_policy.txt

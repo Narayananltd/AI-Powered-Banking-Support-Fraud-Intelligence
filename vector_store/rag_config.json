@@ -1,0 +1,14 @@
+{
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "faiss_index_type": "IndexFlatIP",
+    "similarity_metric": "Cosine Similarity",
+    "total_chunks": 55,
+    "policy_chunks": 35,
+    "qa_chunks": 20,
+    "chunking_strategy": "Section-aware policy chunking",
+    "maximum_section_characters": 1200,
+    "evaluation_scenarios": 5,
+    "successful_policy_retrievals": 5,
+    "top_5_policy_coverage_percent": 100.0
+}

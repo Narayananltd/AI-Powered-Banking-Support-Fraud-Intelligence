@@ -1,0 +1,76 @@
+{
+    "evaluation_name": "Improved Merchant Dispute Retrieval Robustness",
+    "evaluation_date": "2026-12-26T19:56:34",
+    "primary_threshold": 0.3,
+    "fallback_threshold": 0.25,
+    "total_queries": 5,
+    "passed_queries": 5,
+    "failed_queries": 0,
+    "expected_sections": 5,
+    "retrieved_expected_sections": 5,
+    "section_coverage_percentage": 100.0,
+    "fallback_activated_queries": 1,
+    "overall_status": "PASS",
+    "query_results": [
+        {
+            "test_id": 1,
+            "recommended_sections": [
+                "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            ],
+            "retrieved_sections": [
+                "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            ],
+            "fallback_used": false,
+            "missing_sections": [],
+            "passed": true
+        },
+        {
+            "test_id": 2,
+            "recommended_sections": [
+                "3. MERCHANT DISPUTE PROCESS"
+            ],
+            "retrieved_sections": [
+                "3. MERCHANT DISPUTE PROCESS"
+            ],
+            "fallback_used": false,
+            "missing_sections": [],
+            "passed": true
+        },
+        {
+            "test_id": 3,
+            "recommended_sections": [
+                "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            ],
+            "retrieved_sections": [
+                "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            ],
+            "fallback_used": false,
+            "missing_sections": [],
+            "passed": true
+        },
+        {
+            "test_id": 4,
+            "recommended_sections": [
+                "3. MERCHANT DISPUTE PROCESS"
+            ],
+            "retrieved_sections": [
+                "3. MERCHANT DISPUTE PROCESS"
+            ],
+            "fallback_used": false,
+            "missing_sections": [],
+            "passed": true
+        },
+        {
+            "test_id": 5,
+            "recommended_sections": [
+                "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            ],
+            "retrieved_sections": [
+                "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            ],
+            "fallback_used": true,
+            "missing_sections": [],
+            "passed": true
+        }
+    ]
+}

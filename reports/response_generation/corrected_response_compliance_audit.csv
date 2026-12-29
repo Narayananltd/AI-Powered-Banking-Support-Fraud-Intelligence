@@ -1,0 +1,6 @@
+﻿Scenario,Status,Passed Checks,Failed Checks,Prohibited Violations,Missing Requirements,Violations
+Fraud,PASS,7,0,0,,
+Account Access,PASS,3,0,0,,
+KYC,PASS,6,0,0,,
+Loan,PASS,4,0,0,,
+Merchant Dispute,PASS,6,0,0,,

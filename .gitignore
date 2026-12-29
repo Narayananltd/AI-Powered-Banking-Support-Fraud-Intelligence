@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+.venv313/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Backup files
+*.bak
+*.before_*
+*.tmp
+*_backup.py
+*_backup.*
+
+# OS files
+.DS_Store
+Thumbs.db

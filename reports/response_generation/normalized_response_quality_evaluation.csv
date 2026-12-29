@@ -1,0 +1,6 @@
+﻿Scenario,Policy Coverage (%),Safety (%),Uncertainty Handling (%),Actionability (%),Unsupported Flags,Positive Checklist Score (%)
+Fraud,100.0,100.0,100.0,100.0,0,100.0
+Account Access,100.0,100.0,100.0,100.0,0,100.0
+KYC,100.0,100.0,100.0,100.0,0,100.0
+Loan,100.0,100.0,100.0,100.0,0,100.0
+Merchant Dispute,100.0,100.0,100.0,100.0,0,100.0

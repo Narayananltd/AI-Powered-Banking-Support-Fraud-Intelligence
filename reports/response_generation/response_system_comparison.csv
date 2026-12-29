@@ -1,0 +1,6 @@
+﻿Scenario,Original Length,Hardened Length,Policy-Grounded Length,Original Audit,Hardened Audit,Policy-Grounded Audit,Grounded Checks Passed,Grounded Violations
+Fraud,2333,2325,1208,Not re-audited,Review required,PASS,7,0
+Account Access,1142,1217,655,Not re-audited,Review required,PASS,3,0
+KYC,1260,1710,920,Not re-audited,Review required,PASS,6,0
+Loan,1600,1332,782,Not re-audited,Review required,PASS,4,0
+Merchant Dispute,2270,1771,1133,Not re-audited,Review required,PASS,6,0

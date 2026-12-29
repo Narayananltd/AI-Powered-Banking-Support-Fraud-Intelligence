@@ -1,0 +1,10 @@
+{
+    "total_scenarios": 5,
+    "policy_coverage_percent": 100.0,
+    "safety_percent": 100.0,
+    "uncertainty_handling_percent": 100.0,
+    "actionability_percent": 100.0,
+    "positive_checklist_score_percent": 100.0,
+    "unsupported_content_flags": 0,
+    "evaluation_type": "Rule-based checklist evaluation; not independent regulatory certification"
+}

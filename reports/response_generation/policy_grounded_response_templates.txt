@@ -1,0 +1,163 @@
+==========================================================================================
+SCENARIO: Fraud
+==========================================================================================
+
+CUSTOMER RESPONSE
+
+I’m sorry to hear about the unauthorized ₹35,000 transaction.
+I understand how concerning this situation can be.
+
+1. Report the transaction through the Report Fraud option
+   in your mobile banking application.
+2. You may request immediate blocking of your card or account.
+   The supplied policy specifies blocking within 30 minutes
+   of your request.
+3. The supplied policy classifies a single ₹35,000 transaction
+   as Medium Risk, provided no additional high-risk indicators
+   are identified. Medium-risk cases require senior agent review.
+4. The bank's acknowledgement target is within one working hour.
+   A complaint reference number should be provided.
+5. Investigation updates should be provided every seven days.
+6. Report the unauthorized transaction within 72 hours.
+   The policy states that Zero Liability may apply when reported
+   within three working days, subject to applicable conditions
+   and investigation.
+
+SECURITY WARNING:
+Never share your OTP, PIN, CVV or banking passwords with anyone.
+
+IMPORTANT:
+This response does not confirm that your card has been blocked
+or that a refund has been approved.
+
+POLICY BASIS:
+Fraud Handling Policy, Sections 3, 4, 5 and 8.
+
+==========================================================================================
+SCENARIO: Account Access
+==========================================================================================
+
+CUSTOMER RESPONSE
+
+I’m sorry you are unable to access your mobile banking account.
+
+The supplied banking policies do not document a specific
+mobile banking password-reset procedure.
+
+Please visit a bank branch for assistance with verifying
+your identity and addressing your account-access issue.
+
+If you suspect unauthorized access or notice transactions
+you did not make, report the activity through the bank's
+documented fraud-reporting process.
+
+IMPORTANT:
+We cannot confirm that your password has been reset or
+that your account access has been restored.
+
+POLICY BASIS:
+No specific password-reset procedure was found in the
+supplied policy evidence.
+
+==========================================================================================
+SCENARIO: KYC
+==========================================================================================
+
+CUSTOMER RESPONSE
+
+Thank you for contacting us about your incomplete KYC.
+
+The supplied policy confirms that customers have the right
+to update their KYC information at any bank branch.
+
+If Full KYC is required for your account, the policy specifies
+the following documents:
+
+1. An Officially Valid Document (OVD).
+2. A photograph.
+
+Please visit a bank branch to confirm your applicable KYC
+requirements and submit the required documents.
+
+IMPORTANT POLICY INFORMATION:
+
+The supplied policy describes possible consequences
+if KYC remains incomplete:
+
+- Transaction restrictions may apply to credits or debits
+  above ₹10,000.
+- An account may be frozen after six months of pending KYC.
+- An account may be closed after twelve months of pending KYC.
+
+These are policy conditions, not confirmation that any
+restriction, freeze or closure currently applies to your account.
+
+POLICY BASIS:
+KYC Policy, Sections 3, 6 and 7.
+
+==========================================================================================
+SCENARIO: Loan
+==========================================================================================
+
+CUSTOMER RESPONSE
+
+Thank you for contacting us about your home loan application.
+
+According to the supplied loan processing policy, the
+standard home loan processing timeline is 15–21 working days,
+subject to completion of legal and technical verification.
+
+This is a processing timeline, not a guarantee of approval
+or a confirmed status update.
+
+The supplied policy does not document an online application
+tracking procedure or a specific status-checking channel.
+
+You may contact the branch that handled your application
+to make an enquiry about its current status.
+
+IMPORTANT:
+We cannot confirm whether your application is currently
+under review, whether verification is complete, or whether
+the loan has been approved.
+
+POLICY BASIS:
+Loan Processing Policy, Sections 3 and 4.
+
+==========================================================================================
+SCENARIO: Merchant Dispute
+==========================================================================================
+
+CUSTOMER RESPONSE
+
+I’m sorry to hear that the merchant has not received your
+₹5,000 payment.
+
+According to the supplied refund and dispute policy:
+
+1. A dispute may be raised within 30 days of the transaction.
+2. For an eligible card payment, the bank raises a chargeback
+   with the card network within five days of the dispute.
+3. For disputes involving amounts above ₹1,000, the policy
+   specifies provisional credit within 10 working days.
+   Applicability to your particular transaction must be confirmed.
+4. Provisional credit may be reversed if the merchant provides
+   valid evidence that the payment was received.
+5. The final dispute resolution timeline is up to 45 working days.
+
+NEXT STEP:
+
+Please confirm the transaction date and payment method.
+
+The supplied chargeback procedure applies to eligible card
+payments. The supplied evidence does not establish the
+applicable dispute procedure for other payment methods.
+
+IMPORTANT:
+This response does not confirm that a dispute has been filed,
+a chargeback has been initiated, or provisional credit has
+been approved.
+
+POLICY BASIS:
+Refund and Dispute Policy, Section 3.
+

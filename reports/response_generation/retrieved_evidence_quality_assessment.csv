@@ -1,0 +1,6 @@
+category,evidence_type,relevance,finding,action
+Fraud,Policy,High,Definitions and customer reporting process directly support unauthorized transaction queries.,Retain policy evidence.
+Account Access,Q&A,High,"Relevant net banking lockout answer, but no corresponding verified policy document.",Require human verification before using procedural instructions.
+KYC,Policy,High,Identification requirements and KYC categories are directly relevant.,Retain relevant policy sections; verify regulatory claims.
+Loan,Policy,Partial,"Processing timeline is relevant, but introduction and foreclosure sections do not directly answer processing-time queries.",Improve query-specific evidence selection.
+Merchant Dispute,Policy,Partial,"Merchant dispute process is relevant, while introduction and compensation sections provide limited direct support.",Improve query-specific evidence selection.

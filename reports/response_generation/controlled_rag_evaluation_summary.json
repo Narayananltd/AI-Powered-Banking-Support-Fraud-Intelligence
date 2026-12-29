@@ -1,0 +1,14 @@
+{
+    "controlled_filtering": {
+        "total_scenarios": 3,
+        "passed": 3
+    },
+    "backward_compatibility": {
+        "total_scenarios": 5,
+        "passed": 5
+    },
+    "total_scenarios": 8,
+    "total_passed": 8,
+    "overall_status": "PASS",
+    "account_access_note": "Retrieved evidence consists of Q&A entries, not verified official policy. Human verification is required."
+}

@@ -1,0 +1,9 @@
+Metric,Value
+Total Tickets,200.0
+Total Normalized Query Patterns,47.0
+Consistent Sentiment Patterns,9.0
+Conflicting Sentiment Patterns,38.0
+Percentage of Conflicting Patterns,80.85
+Tickets in Consistent Patterns,10.0
+Tickets in Conflicting Patterns,190.0
+Number of Sentiment Classes,6.0
